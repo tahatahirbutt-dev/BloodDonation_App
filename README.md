@@ -1,7 +1,6 @@
-<p align="center">
-  <img src="assets/icon/app_icon.png" width="96" alt="Blood Donor ISB app icon">
-</p>
-# Blood Donor ISB
+
+## Blood Donor ISB
+![Blood Donation App icon](assets/icon/app_icon.png)
 
 [![CI](https://github.com/tahatahirbutt-dev/BloodDonation_App/actions/workflows/ci.yml/badge.svg)](https://github.com/tahatahirbutt-dev/BloodDonation_App/actions/workflows/ci.yml)
 
