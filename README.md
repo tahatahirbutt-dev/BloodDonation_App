@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/icon/app_icon.png" width="96" alt="Blood Donor ISB app icon">
+</p>
 # Blood Donor ISB
 
 [![CI](https://github.com/tahatahirbutt-dev/BloodDonation_App/actions/workflows/ci.yml/badge.svg)](https://github.com/tahatahirbutt-dev/BloodDonation_App/actions/workflows/ci.yml)
@@ -9,16 +12,16 @@ Built as a solo, production-style project on the free Firebase Spark plan: Clean
 ## Screenshots
 
 <p align="center">
-  <img src="docs/UI_Screenshots/RequestsPage.png" width="200" alt="Blood requests feed">
+  <img src="docs/UI_Screenshots/RequestsHomePage.png" width="200" alt="Blood requests feed">
+  <img src="docs/UI_Screenshots/OpenedRequestsCard.png" width="200" alt="Request detail with I can help">
   <img src="docs/UI_Screenshots/FindDonors.png" width="200" alt="Find donors by blood group and distance">
-  <img src="docs/UI_Screenshots/MineRequests.png" width="200" alt="My blood requests">
 </p>
 <p align="center">
-  <img src="docs/UI_Screenshots/PostRequest.png" width="200" alt="Post a blood request">
+  <img src="docs/UI_Screenshots/MineRequests.png" width="200" alt="My blood requests">
   <img src="docs/UI_Screenshots/Profile.png" width="200" alt="Donor profile and privacy switches">
 </p>
 
-All names and numbers in the screenshots are fictional test data.
+All names and numbers in the screenshots are test data.
 
 ## Features
 
