@@ -1,12 +1,12 @@
-
 ## Blood Donor ISB
-![Blood Donation App icon](assets/icon/app_icon.png)
 
 [![CI](https://github.com/tahatahirbutt-dev/BloodDonation_App/actions/workflows/ci.yml/badge.svg)](https://github.com/tahatahirbutt-dev/BloodDonation_App/actions/workflows/ci.yml)
 
 A Flutter app for **Islamabad and Rawalpindi** that connects people who need blood with compatible donors nearby. A person posts a request, matching donors see it and respond, and **a donor's phone number is shared with the requester only at the moment the donor taps "I can help"**.
 
 Built as a solo, production-style project on the free Firebase Spark plan: Clean Architecture, typed error handling, and an automated test suite that includes security-rule tests. It is a portfolio project and is not published on the Play Store.
+
+![Blood Donation App icon](assets/icon/app_icon.png)
 
 ## Screenshots
 
