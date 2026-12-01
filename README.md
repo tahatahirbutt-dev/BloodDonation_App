@@ -4,8 +4,8 @@
 
 A Flutter app for **Islamabad and Rawalpindi** that connects people who need blood with compatible donors nearby. A person posts a request, matching donors see it and respond, and **a donor's phone number is shared with the requester only at the moment the donor taps "I can help"**.
 
-Built as a solo, production-style project on the free Firebase Spark plan: Clean Architecture, typed error handling, and an automated test suite that includes security-rule tests. It is a portfolio project and is not published on the Play Store.
-
+Built as a solo, production-style project on the free Firebase Spark plan: Clean Architecture, typed error handling, and an automated test suite that includes security-rule tests. 
+Blood Donor ISB is a work in progress. It runs on a real Firebase project and I test it on a physical Android phone, but it is **not yet on Google Play** and has not been used by real donors. A public release is planned soon.
 ![Blood Donation App icon](assets/icon/app_icon.png)
 
 ## Screenshots
@@ -20,7 +20,7 @@ Built as a solo, production-style project on the free Firebase Spark plan: Clean
   <img src="docs/UI_Screenshots/Profile.png" width="200" alt="Donor profile and privacy switches">
 </p>
 
-All names and numbers in the screenshots are test data.
+All names and numbers in the screenshots are real-test data.
 
 ## Features
 
